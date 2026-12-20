@@ -4,7 +4,7 @@
 
 基于 [WinDivert](https://reqrypt.org/windivert.html) 在用户态捕获 TCP / UDP 数据包，纯 Win32 / GDI+ 自绘界面，C++17 编写，无需安装，不写注册表。
 
-[下载](https://github.com/Pockoo/PockooWall/releases) · [反馈问题](https://github.com/Pockoo/PockooWall/issues)
+[下载使用](https://github.com/Pockoo/PockooWall/releases) · [反馈问题](https://github.com/Pockoo/PockooWall/issues)
 
 ![预览](img/001.png)
 
