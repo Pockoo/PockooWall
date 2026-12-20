@@ -6,10 +6,7 @@
 
 [下载](https://github.com/Pockoo/PockooWall/releases) · [反馈问题](https://github.com/Pockoo/PockooWall/issues)
 
-<!-- 截图：
-![概览](docs/overview.png)
-![询问弹窗](docs/prompt.png)
--->
+![预览](img/001.png)
 
 ## 特性
 
