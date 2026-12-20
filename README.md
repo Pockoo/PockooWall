@@ -82,6 +82,7 @@
 
 | 文件 | 说明 |
 | --- | --- |
+| `pockoowall.exe` | 主程序（文件仅 1.6 MB 大小） |
 | `pockoowall.ini` | 程序设置 |
 | `rules.ini` | 规则（含命中统计） |
 | `limits.ini` | 程序限速 |
