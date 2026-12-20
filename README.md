@@ -2,7 +2,7 @@
 
 > 轻量、现代、绿色便携的 Windows 网络防火墙：**按程序管控每一条连接**，新连接先拦下、由你决定放行还是阻止。
 
-基于 [WinDivert](https://reqrypt.org/windivert.html) 在用户态捕获 TCP / UDP 数据包，纯 Win32 / GDI+ 自绘界面，C++17 编写，无需安装，不写注册表。
+基于 WinDivert 在用户态捕获 TCP / UDP 数据包，纯 Win32 / GDI+ 自绘界面，C++17 编写，无需安装，不写注册表。
 
 [下载使用](https://github.com/Pockoo/PockooWall/releases) · [反馈问题](https://github.com/Pockoo/PockooWall/issues)
 
