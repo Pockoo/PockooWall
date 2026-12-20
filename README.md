@@ -98,7 +98,7 @@ WinDivert 需要加载内核驱动来捕获数据包。
 
 **会被杀毒软件误报吗？**
 
-PockooWall 通过 [WinDivert](https://reqrypt.org/windivert.html) 读取并回注网络数据包，其驱动文件 `WinDivert64.sys` 有时会被安全软件提示。程序本身不使用钩子，也不注入其他进程。遇到误报时，将程序文件夹加入信任即可。
+PockooWall 通过 [WinDivert](https://reqrypt.org/windivert.html) 读取并回注网络数据包，其驱动文件 `WinDivert64.sys` 有时会被安全软件提示。程序本身安全纯净，不使用钩子，也不注入其他进程。遇到误报时，将程序文件夹加入信任即可。
 
 **规则里为什么 `svchost.exe` 不生效？**
 
